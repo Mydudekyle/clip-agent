@@ -1,0 +1,29 @@
+{
+  "partner": "carbon6",
+  "program": "OceanDeep Launch — Hosted Partner",
+  "revenueShare": "15%",
+  "terms": "Carbon6 hosts, maintains infrastructure, and distributes. Partner retains IP and receives 85% of all revenue.",
+  "solution": {
+    "name": "clip_agent",
+    "score": 85,
+    "status": "WORKING",
+    "type": "project"
+  },
+  "hosted": {
+    "org": "VltrnOne",
+    "launchedAt": "2026-04-08T04:15:36.554Z",
+    "poweredBy": "OceanDeep Ecosystem Intelligence"
+  },
+  "revenue": {
+    "toolId": "clip-agent",
+    "model": "freemium",
+    "gatewayUrl": "http://localhost:6100",
+    "productionUrl": "https://carbon6.agency/api/v1",
+    "split": {
+      "carbon6": 0.15,
+      "partner": 0.85
+    },
+    "sdk": "lib/c6_revenue.py",
+    "configuredAt": "2026-04-08T04:24:59.746Z"
+  }
+}
