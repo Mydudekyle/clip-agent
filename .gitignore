@@ -1,0 +1,9 @@
+.DS_Store
+__pycache__/
+models/
+fonts/
+mcp-server/node_modules/
+mcp-server/dist/
+*.mp4
+*.mov
+*.wav
